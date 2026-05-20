@@ -1,0 +1,84 @@
+
+> seo-sop@0.1.0 dev
+> next dev -H 0.0.0.0
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://0.0.0.0:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 1983ms
+ ○ Compiling /research ...
+ ✓ Compiled /research in 1404ms (666 modules)
+ GET /research 200 in 1629ms
+ ✓ Compiled in 157ms (331 modules)
+ GET /research 200 in 21ms
+ ○ Compiling / ...
+ ✓ Compiled / in 555ms (671 modules)
+ GET / 200 in 658ms
+ ✓ Compiled /research in 62ms (342 modules)
+ GET /research 200 in 106ms
+ GET /research 200 in 7ms
+ ✓ Compiled /build in 177ms (672 modules)
+ GET /build 200 in 206ms
+ GET /research 200 in 8ms
+ GET /build 200 in 6ms
+ ✓ Compiled /optimize in 149ms (681 modules)
+ GET /optimize 200 in 181ms
+ ✓ Compiled /monitor in 207ms (690 modules)
+ GET /monitor 200 in 244ms
+ GET /optimize 200 in 8ms
+ GET /build 200 in 8ms
+ GET /research 200 in 10ms
+ GET /build 200 in 7ms
+ GET /optimize 200 in 6ms
+ GET /monitor 200 in 6ms
+ GET /optimize 200 in 6ms
+ GET /research 200 in 6ms
+ ✓ Compiled /requirements in 251ms (709 modules)
+ GET /requirements 200 in 291ms
+ GET /research 200 in 7ms
+ GET /requirements 200 in 5ms
+ GET /research 200 in 5ms
+ ✓ Compiled /research/content-gap in 216ms (718 modules)
+ GET /research/content-gap 200 in 252ms
+ ✓ Compiled /research/keywords in 280ms (737 modules)
+ GET /research/keywords 200 in 318ms
+ GET /optimize 200 in 8ms
+ ✓ Compiled /optimize/technical in 184ms (744 modules)
+ GET /optimize/technical 200 in 220ms
+ ✓ Compiled /dashboard in 272ms (751 modules)
+ GET /dashboard 200 in 311ms
+ GET /research 200 in 8ms
+ GET / 200 in 10ms
+ ✓ Compiled /_not-found in 218ms (749 modules)
+ GET /requirements/new 404 in 264ms
+ GET /requirements/new 404 in 29ms
+ GET / 200 in 41ms
+ ✓ Compiled in 422ms (763 modules)
+ GET / 200 in 32ms
+ GET / 200 in 52ms
+ GET /research 200 in 11ms
+ GET /build 200 in 8ms
+ GET /optimize 200 in 8ms
+ ✓ Compiled /monitor in 115ms (385 modules)
+ GET /monitor 200 in 174ms
+ ✓ Compiled /monitor/rankings in 326ms (752 modules)
+ GET /monitor/rankings 200 in 363ms
+ ✓ Compiled /monitor/backlinks in 371ms (761 modules)
+ GET /monitor/backlinks 200 in 406ms
+ ✓ Compiled /dashboard in 125ms (403 modules)
+ GET /dashboard 200 in 168ms
+ ✓ Compiled /requirements in 220ms (412 modules)
+ GET /requirements 200 in 265ms
+ GET /research 200 in 11ms
+ GET /build 200 in 9ms
+ GET /optimize 200 in 8ms
+ GET /monitor 200 in 8ms
+ GET /monitor/rankings 200 in 8ms
+ GET /monitor/backlinks 200 in 7ms
+ ✓ Compiled /monitor/reports in 372ms (764 modules)
+ GET /monitor/reports 200 in 409ms
+ ✓ Compiled /monitor/alerts in 282ms (779 modules)
+ GET /monitor/alerts 200 in 320ms
